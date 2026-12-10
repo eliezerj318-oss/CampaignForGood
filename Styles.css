@@ -1,0 +1,105 @@
+body {
+  background-image: url("Photos/forest.gif");
+  background-repeat: no-repeat;
+  background-size: 1100px 430px;
+  background-attachment: scroll;
+  color: #233b2b;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@font-face {
+  font-family: "Stardust Christmas";
+  src: url("Fonts/Stardust Christmas.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: Dune;
+  src: url("Fonts/Dune_Rise.otf");
+}
+
+h2,
+h3,
+header p {
+  font-family: "Stardust Christmas", sans-serif;
+}
+
+header {
+  padding: 130px 20px;
+  text-align: center;
+}
+
+h1 {
+  animation: effect 2s linear infinite;
+  font-family: Dune, sans-serif;
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+header p {
+  color: white;
+  font-size: 20px;
+  text-shadow: 1px 1px 3px black;
+}
+
+nav {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: #145a32;
+  margin: 0 10px;
+}
+
+section {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
+  margin: 20px auto;
+  max-width: 850px;
+  padding: 20px;
+  transition: opacity 0.8s;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+h2 {
+  color: #27623f;
+}
+
+a {
+  color: #145a32;
+}
+
+.poster {
+  display: block;
+  margin: 20px auto 0;
+  max-width: 220px;
+  width: 100%;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+footer {
+  padding: 15px;
+  text-align: center;
+}
+
+@keyframes effect {
+  0% {
+    color: green;
+  }
+  50% {
+    color: lightgreen;
+  }
+  100% {
+    color: green;
+  }
+}
+
